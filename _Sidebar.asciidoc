@@ -1,0 +1,32 @@
+namespace qtreports {
+
+	class Engine : public QObject {
+
+	public:
+		Engine( QObject * parent = 0 );
+		~Engine();
+/* ВСЕ bool функции воздваращет тру, если функция успешно выполнена, иначе возвращает fals и в Last error останавливается описание текучей ошибки*/ 
+
+		bool	compile( const QString & path );  //создает внутреннюю структуру из исходного файла, которая передается переменной path
+		bool	setParameters( const QMap< QString, QString > & map ); //задает параметры шаблона; передается map(ассоциированный массив, в котором каждой переменной ассоциируется свое значение)
+		bool	setConnection( const QSqlDatabase & connection ); //что делает пока не описано, передается соединение, чтобы отчет мог по нему получить данные
+
+		bool	createPDF( const QString & path ); /*создание ПДФ, передается путь где будет создан файл пдф, включая расширение*/ 
+		bool	createHTML( const QString & path );/*создание ХТМЛ, передается путь где будет создан файл ХТМЛ, включая расширение*/ 
+		bool	print(); //сначала выводится превью с возможностью дальнейшей печати
+
+		const QString		getLastError() const; //возвращает строку с последней ошибкой
+		const QWidgetPtr	getWidget() const; // возвращает внутреннюю структуру отчета
+		const bool			isCompiled() const; // возвращает результат последней компиляции
+
+
+	private:
+		QString		m_lastError, m_compiledPath;
+		QWidgetPtr	m_widget;
+		bool		m_isCompiled; //скомпилировалась да или нет
+
+		void		drawPreview( QPrinter * printer ); // отрисовка внутренней структуры в окно предпросмотра
+
+	};
+
+}
