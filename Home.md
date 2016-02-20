@@ -1,3 +1,8 @@
 Welcome to the QtReports wiki!
+* Начало
+* Первый шаг
 
-**We need to create good .pro files**
+*** 
+# Описание функций и тегов.
+* Теги
+* Функции
