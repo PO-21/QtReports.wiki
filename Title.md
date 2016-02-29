@@ -7,15 +7,15 @@ Title (парный)
 Пример:
 
 `<title>
-       `<band height="50">`
+       <band height="50">
 
-          `<staticText>`
+          <staticText>
    
-               `<reportElement x="100" y="16" width="100" height="20"/>`
+               <reportElement x="100" y="16" width="100" height="20"/>
 
-               `<textElement verticzlAlignment="Top" textAlignment="Right"/>`
+               <textElement verticzlAlignment="Top" textAlignment="Right"/>
 
-          `</ststicText>`
+          </ststicText>
 
-       `</band>
+       </band>
 `<title>`
