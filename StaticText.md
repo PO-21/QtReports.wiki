@@ -25,4 +25,4 @@ StaticText (парный)
      <text><![CDATA[Это пример использования форматирования с помощью `textElement]]>
      </text>
 
-`</ststicText>`
+`</staticText>`
