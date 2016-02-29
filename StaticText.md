@@ -18,10 +18,10 @@ StaticText (парный)
 
 `<staticText>`
 
-     `<reportElement x="0" y="40" width="500" height="20"/>`
+     <reportElement x="0" y="40" width="500" height="20"/>
 
-     `<textElement verticalAlignment="Top" textAligment="Right"/>`
+     <textElement verticalAlignment="Top" textAligment="Right"/>
 
-     `<text><![CDATA[Это пример использования форматирования с помощью `textElement]]></text>`
+     <text><![CDATA[Это пример использования форматирования с помощью `textElement]]></text>
 
 </ststicText>`
