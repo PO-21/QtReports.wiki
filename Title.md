@@ -6,7 +6,7 @@ Title (парный)
 
 Пример:
 
-`<title>
+`<title>`
        <band height="50">
 
           <staticText>
