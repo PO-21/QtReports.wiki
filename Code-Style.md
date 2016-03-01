@@ -4,6 +4,6 @@
 
 + Methods names: **Class::getValue()**
 
-+ Class variables: **VariableType m_variableName**
++ Private/protected class variables: **VariableType m_variableName**
 
 + etc.
