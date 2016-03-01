@@ -4,4 +4,6 @@
 
 + Methods names: **Class::getValue()**
 
++ Class variables: **VariableType m_variableName**
+
 + etc.
