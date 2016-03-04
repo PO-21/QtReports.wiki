@@ -21,3 +21,4 @@
 
 ## Информация
 * [Code Style](https://github.com/PO-21/QtReports/wiki/Code-Style)
+* [Документы](https://github.com/PO-21/QtReports/tree/master/doc)
