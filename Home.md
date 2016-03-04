@@ -2,7 +2,7 @@
 
 ## Состав команды:
 
-Руководитель: [Федосеев Андрей Анатольевич]().
+Руководитель: [Федосеев Андрей Анатольевич](https://github.com/faaswdepkhab).
 
 * [Придня Илья](https://github.com/orgs/PO-21/people/TenikOne) , [Расновский Алексей](https://github.com/orgs/PO-21/people/AngelAxel), [Кулагина Мария](https://github.com/orgs/PO-21/people/MariyaMari), [Коржавин Валерий](https://github.com/orgs/PO-21/people/njoyCoder);  
 * [Карманов Дмитрий](https://github.com/orgs/PO-21/people/KarmannO), [Гиндулина Алина](https://github.com/orgs/PO-21/people/ElaineZireael), [Черных Владимир](https://github.com/orgs/PO-21/people/Syler1984), [Ушаков Андрей](https://github.com/orgs/PO-21/people/Werzet), [Стуков Константин](https://github.com/orgs/PO-21/people/HavenDV);
