@@ -7,11 +7,11 @@ net.sf.jasperreports.engine.JRDataSource при заполнении отчет�
 
 `<!ELEMENT queryString (#PCDATA)>`
 
-`<!ATTLIST queryString
+`<!ATTLIST queryString`
 
-language CDATA "sql"
+`language CDATA "sql"`
 
->`
+`>`
 
 ***
 Существует три возможных способа использовать параметры запроса:
@@ -23,15 +23,15 @@ language CDATA "sql"
 
 `<queryString>`
 
-`<!CDATA[
+`<!CDATA[`
 
-SELECT *FROM Orders WHERE orderID <= $P{MaxOrderID} ORDER BY ShipCountry
+`SELECT *FROM Orders WHERE orderID <= $P{MaxOrderID} ORDER BY ShipCountry`
 
-]]>`
+`]]>`
 
-`</queryString>
+`</queryString>`
 
-* `$P!{paramName} Syntax
+* `$P!{paramName} Syntax`
 
 Иногда бывает полезно использовать параметры для динамического изменения части SQL -  запроса 
 или для передачи всего SQL - запроса в качестве параметра для отчета наполнения процедур. В таких
@@ -39,11 +39,11 @@ SELECT *FROM Orders WHERE orderID <= $P{MaxOrderID} ORDER BY ShipCountry
 
 `<queryString>`
 
-`<![CDATA[
+`<![CDATA[`
 
-SELECT *FROM $P!{MyTable} ORDER BY $P!{OrderByClause}
+`SELECT *FROM $P!{MyTable} ORDER BY $P!{OrderByClause}`
 
-]]>`
+`]]>`
 
 `</queryString>`
 
@@ -62,11 +62,11 @@ SELECT *FROM $P!{MyTable} ORDER BY $P!{OrderByClause}
 
 `<queryString>`
 
-`<![CDATA[
+`<![CDATA[`
 
-SELECT *FROM Order WHERE $X{IN, ShipCountry, CountryList}
+`SELECT *FROM Order WHERE $X{IN, ShipCountry, CountryList}`
 
-]]>`
+`]]>`
 
 `</queryString>`
 
