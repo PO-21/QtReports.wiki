@@ -3,11 +3,11 @@
 
 `<!ELEMENT field (property*, fieldDescription?)>`
 
-`<!ATTLIST filed 
+`<!ATTLIST filed` 
 
-name CDATA #REQUIRED
+`name CDATA #REQUIRED`
 
-lass CDATA "java.lang.String">`
+`lass CDATA "java.lang.String">`
 
 `<!ELEMENT fieldDescription(#PCDATA)>`
 
