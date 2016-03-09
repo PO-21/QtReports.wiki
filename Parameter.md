@@ -10,12 +10,12 @@ Parameter (одиночный)
 
 Пример обьявления параметра:
 
-`<parameter name="name_parameter" class="name_class" />
-
+`<parameter name="name_parameter" class="name_class" />`
 ***
 Что бы использовать параметр, используется конструкция:
 
 $P{name_parametr}, где name_parameter - имя обьявленного ранее параметра.
 
 Пример обращения к конкретному параметру:
-<![CDATA[$P{name_parameter}]]>
+
+`<![CDATA[$P{name_parameter}]]>`
