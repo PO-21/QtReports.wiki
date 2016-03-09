@@ -27,23 +27,23 @@
 -Group - инициализируется заново каждый раз, когда задается новая группа.
 
 
-* - resetGroup - если resetGroup используется, то он содержит имя группы и работает только в сочетании
+* resetGroup - если resetGroup используется, то он содержит имя группы и работает только в сочетании
 с атрибутом resetType, значение которого будет resetType=Group.
 
-* - incrementType - переодичность приращения переменной(None|Report|Page|Column|Group). По умолчанию переменная 
+* incrementType - переодичность приращения переменной(None|Report|Page|Column|Group). По умолчанию переменная 
 инкрементируется с каждой записью из источника данных. 
 
 Варианты значений:
 
-- None - переменная инкрементируется с каждой записью (by Default).
+-None - переменная инкрементируется с каждой записью (by Default).
 
-- Report - перменная никогда не инкрементируется.
+-Report - перменная никогда не инкрементируется.
 
-- Page - переменная инкрементируется с каждым новой страницей.
+-Page - переменная инкрементируется с каждым новой страницей.
 
-- Column - переменная инкрементируется с каждым новым столбцом.
+-Column - переменная инкрементируется с каждым новым столбцом.
 
-- Group -  инкрементируется каждый раз, когда задается новая группа.
+-Group -  инкрементируется каждый раз, когда задается новая группа.
 
 * incrementGroup - если incrementGroup используется, то он содержит имя группы и работает только в сочатании
 с атрибутом incrementType, значение которого будет incrementType=Group.
@@ -73,10 +73,10 @@
 
 # Пример использования:
 
-`<variable name="sumAbsenceByDiscipline" class="java.lang.Integer" resetType="Group" resetGroup="Discipline" calculation="Sum">
-    <variableExpression><![CDATA[$F{absence}]]></variableExpression>
+`<variable name="sumAbsenceByDiscipline" class="java.lang.Integer" resetType="Group" resetGroup="Discipline" `calculation="Sum">
+    <variableExpression><![CDATA[$F{absence}]]></variableExpression>`
     <initialValueExpression><![CDATA[0]]></initialValueExpression>
-</variable>
+</variable>`
     
 <variable name="sumAbsenceByName" class="java.lang.Integer" resetType="Group" resetGroup="Student name" calculation="Sum">
     <variableExpression><![CDATA[$F{absence}]]></variableExpression>
