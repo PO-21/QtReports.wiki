@@ -10,4 +10,6 @@
 
 + Tab: no, only spaces.
 
++ Mandatory inclusion in braces single operator: `if ( true ) { do(); }`
+
 + etc.
