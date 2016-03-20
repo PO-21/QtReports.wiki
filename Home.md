@@ -4,9 +4,10 @@
 
 Руководитель: [Федосеев Андрей Анатольевич](https://github.com/faaswdepkhab).
 
-# Первая бригада. Разработка входного формата. 
+## Первая бригада. 
+Разработка входного формата. 
 
-[Придня Илья](https://github.com/orgs/PO-21/people/TenikOne) , [Расновский Алексей](https://github.com/orgs/PO-21/people/AngelAxel), [Кулагина Мария](https://github.com/orgs/PO-21/people/MariyaMari), [Коржавин Валерий](https://github.com/orgs/PO-21/people/njoyCoder);  
+Состав: [Придня Илья](https://github.com/orgs/PO-21/people/TenikOne) , [Расновский Алексей](https://github.com/orgs/PO-21/people/AngelAxel), [Кулагина Мария](https://github.com/orgs/PO-21/people/MariyaMari), [Коржавин Валерий](https://github.com/orgs/PO-21/people/njoyCoder);  
 
 Цели:
 * Организация многоуровневой структуры
@@ -16,9 +17,10 @@
 * Использование параметров и переменных в отчете
 * Использование запросов в отчете
 
-# Вторая бригада. Генерация отчета.
+## Вторая бригада. 
+Генерация отчета.
 
-[Карманов Дмитрий](https://github.com/orgs/PO-21/people/KarmannO), [Гиндулина Алина](https://github.com/orgs/PO-21/people/ElaineZireael), [Черных Владимир](https://github.com/orgs/PO-21/people/Syler1984), [Ушаков Андрей](https://github.com/orgs/PO-21/people/Werzet), [Стуков Константин](https://github.com/orgs/PO-21/people/HavenDV);
+Состав: [Карманов Дмитрий](https://github.com/orgs/PO-21/people/KarmannO), [Гиндулина Алина](https://github.com/orgs/PO-21/people/ElaineZireael), [Черных Владимир](https://github.com/orgs/PO-21/people/Syler1984), [Ушаков Андрей](https://github.com/orgs/PO-21/people/Werzet), [Стуков Константин](https://github.com/orgs/PO-21/people/HavenDV);
 
 Цели:
 * Реализация компиляции отчета (построение обьектной модели по макету отчета)
@@ -27,9 +29,10 @@
 * Печать отчета
 * Предварительный просмотр
 
-# Третья бригада. Документирование.
+## Третья бригада. 
+Документирование.
 
-[Сафанюк Иван](https://github.com/orgs/PO-21/people/PO21), [Соболев Максим](https://github.com/orgs/PO-21/people/3LIZIUM), [Гудин Евгений](https://github.com/orgs/PO-21/people/gooodzilla), [Левицкий Борис](https://github.com/orgs/PO-21/people/Lewis030), Баранский Виталий.
+Состав: [Сафанюк Иван](https://github.com/orgs/PO-21/people/PO21), [Соболев Максим](https://github.com/orgs/PO-21/people/3LIZIUM), [Гудин Евгений](https://github.com/orgs/PO-21/people/gooodzilla), [Левицкий Борис](https://github.com/orgs/PO-21/people/Lewis030), Баранский Виталий.
 
 Цели:
 * Справка по API
