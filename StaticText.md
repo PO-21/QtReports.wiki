@@ -12,7 +12,7 @@ StaticText (парный)
 
 - `textAlignment` - выравнивание текста `(Left|Center|Right|Justified)`
 
-- `verticalAlignment - вертикальное выравнивание текста `(Top|Middle|Bottom)`
+- `verticalAlignment` - вертикальное выравнивание текста `(Top|Middle|Bottom)`
 
 Пример использования:
 
