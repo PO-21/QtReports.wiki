@@ -17,24 +17,24 @@ HireDate datetime 8
 
 Поля отчета следует указать следующим образом:
 
-`<field name="EmployeeID" class="java.lang.Integer"/>`
+`<field name="EmployeeID" class="Integer"/>`
 
-`<field name="LastName" class="java.lang.String"/>`
+`<field name="LastName" class="String"/>`
 
-`<field name="FirstName" class="java.lang.String"/>`
+`<field name="FirstName" class="String"/>`
 
-`<field name="HireDate" class="java.util.Data"/>`
+`<field name="HireDate" class="Data"/>`
 
 name - атрибут имени элемента <field> является обязательным. Это позволяет ссылаться на поле в отчете по названию.
 
-class - второй атрибут <field> определяет имя класса для назначений полей. По умолчанию является java.lang.String,
+class - второй атрибут <field> определяет имя класса для назначений полей. По умолчанию является String,
 но оно может быть изменено на любой класс доступный во время выполнения.
 
 `<fieldDescription>` - это дополнительный текстовый фрагмент может оказаться очень полезным при реализации
 пользовательских данных. Например, вы можете хранить в нем ключ, или любую информацию, которая может
 понадобиться для того, чтобы восстановить значение поля из источника пользовательских данных во время выполнения.
 
-`<field name="PersonName" class="java.lang.String" isForPromting="true">`
+`<field name="PersonName" class="String" isForPromting="true">`
 
 `<fieldDescription>PERSON NAME</fieldDescription>`
 
