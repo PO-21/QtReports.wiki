@@ -4,7 +4,7 @@ Report (парный)
 
 Необязательные атрибуты: 
 * - pageWidth `(default 595)` 
-* - pageHeight `(default 595)` 
+* - pageHeight `(default 842)` 
 * - orientation `(Portrait|Landscape)`
 
 Дочерние элементы:  `<style>, <title>, <detail>`.
