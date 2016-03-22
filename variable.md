@@ -73,14 +73,14 @@
 
 # Пример использования:
 
-`<variable name="sumAbsenceByDiscipline" class="java.lang.Integer" resetType="Group" resetGroup="Discipline" calculation="Sum">`
+`<variable name="sumAbsenceByDiscipline" class="Integer" resetType="Group" resetGroup="Discipline" calculation="Sum">`
 
     `<variableExpression><![CDATA[$F{absence}]]></variableExpression>`
 
     `<initialValueExpression><![CDATA[0]]></initialValueExpression>`
 `</variable>`
     
-`<variable name="sumAbsenceByName" class="java.lang.Integer" resetType="Group" resetGroup="Student name" calculation="Sum">`
+`<variable name="sumAbsenceByName" class="Integer" resetType="Group" resetGroup="Student name" calculation="Sum">`
 
     `<variableExpression><![CDATA[$F{absence}]]></variableExpression>`
 
