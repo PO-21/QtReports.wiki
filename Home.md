@@ -49,6 +49,7 @@
 * [Половина пути пройдена!](https://github.com/PO-21/QtReports/wiki/%D0%9F%D0%BE%D0%BB%D0%BE%D0%B2%D0%B8%D0%BD%D0%B0-%D0%BF%D1%83%D1%82%D0%B8-%D0%BF%D1%80%D0%BE%D0%B9%D0%B4%D0%B5%D0%BD%D0%B0!) - четвертое собрание 8 марта 2016
 * [Поправки в планах](https://github.com/PO-21/QtReports/wiki/%D0%9F%D0%BE%D0%BF%D1%80%D0%B0%D0%B2%D0%BA%D0%B8-%D0%B2-%D0%BF%D0%BB%D0%B0%D0%BD%D0%B0%D1%85) - четвертое собрание 16 марта 2016
 * [Собрание](https://github.com/PO-21/QtReports/wiki/%D0%9F%D1%8F%D1%82%D0%BE%D0%B5-%D1%81%D0%BE%D0%B1%D1%80%D0%B0%D0%BD%D0%B8%D0%B5) - пятое собрание 22 марта 2016
+* [Только действия!](https://github.com/PO-21/QtReports/wiki/%D0%A8%D0%B5%D1%81%D1%82%D1%80%D0%BE%D0%B5-%D1%81%D0%BE%D0%B1%D1%80%D0%B0%D0%BD%D0%B8%D0%B5) - шестое собрание 29 марта 2016
 
 *** 
 ## Описание функций и тегов.
