@@ -13,4 +13,4 @@
 * Short
 * BigDecimal
 * Number
-* String
+* String (По умолчанию)
