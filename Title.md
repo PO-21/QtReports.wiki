@@ -13,9 +13,11 @@ Title (парный)
    
                <reportElement x="100" y="16" width="100" height="20"/>
 
-               <textElement verticzlAlignment="Top" textAlignment="Right"/>
+               <textElement verticalAlignment="Top" textAlignment="Right"/>
 
-          </ststicText>
+               <text><![CDATA[Title]]></text>
+
+          </staticText>
 
        </band>
 `<title>`
