@@ -22,7 +22,7 @@ StaticText (парный)
 
      <textElement verticalAlignment="Top" textAligment="Right"/>
 
-     <text><![CDATA[Это пример использования форматирования с помощью `textElement]]>
+     <text><![CDATA[Это пример использования форматирования с помощью textElement]]>
      </text>
 
 `</staticText>`
