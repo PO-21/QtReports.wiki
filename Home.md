@@ -7,7 +7,7 @@
 ## Первая бригада. 
 Разработка входного формата. 
 
-Состав: [Придня Илья](https://github.com/orgs/PO-21/people/TenikOne) , [Расновский Алексей](https://github.com/orgs/PO-21/people/AngelAxel), [Кулагина Мария](https://github.com/orgs/PO-21/people/MariyaMari), [Коржавин Валерий](https://github.com/orgs/PO-21/people/njoyCoder);  
+Состав: [Придня Илья](https://github.com/orgs/PO-21/people/TenikOne) , [Расновский Алексей](https://github.com/orgs/PO-21/people/AngelAxel), [Кулагина Мария](https://github.com/orgs/PO-21/people/MariyaMari), [Коржавин Валерий](https://github.com/orgs/PO-21/people/njoyCoder),[Сатаев Иван](https://github.com/orgs/PO-21/people/IvanSataev);  
 
 Цели:
 * Организация многоуровневой структуры
