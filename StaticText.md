@@ -12,17 +12,16 @@ StaticText (парный)
 
 - `textAlignment` - выравнивание текста `(Left|Center|Right|Justified)` - необязателен
 
-- `verticalAlignment` - вертикальное выравнивание текста `(Top|Middle|Bottom)` - необязателен
+- `textVAlignment` - вертикальное выравнивание текста `(Top|Middle|Bottom)` - необязателен
 
 Пример использования:
 
 `<staticText>`
 
-     <reportElement x="0" y="40" width="500" height="20"/>
+        <reportElement x="20" y="20" width="250" height="20" />
 
-     <textElement verticalAlignment="Top" textAligment="Right"/>
+		<textElement textAlignment="Right" textVAlignment="Top" />
 
-     <text><![CDATA[Это пример использования форматирования с помощью textElement]]>
-     </text>
+        <text><![CDATA[$P{i am staticText}]]></text>
 
 `</staticText>`
